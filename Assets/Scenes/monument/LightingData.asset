@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1120 &112000000
+LightingDataAsset:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LightingData
+  m_Scene: {fileID: 102900000, guid: ff44af7f9bf4c3b4eacaeaac44ddc9ae, type: 3}
+  m_Lightmaps:
+  - serializedVersion: 2
+    m_Lightmap: {fileID: 2800000, guid: cc8326fbe8b12f64a95e92689f367ff4, type: 2}
+    m_DirLightmap: {fileID: 2800000, guid: 39459ffaecfdabd46a31f0e599f78eca, type: 2}
+    m_ShadowMask: {fileID: 0}
+  - serializedVersion: 2
+    m_Lightmap: {fileID: 2800000, guid: af350271c7323e54981521080af4e95e, type: 2}
+    m_DirLightmap: {fileID: 2800000, guid: d0ff762f67f455641bf4038fa1d00740, type: 2}
+    m_ShadowMask: {fileID: 0}
+  m_AOTextures: []
+  m_LightmapsCacheFiles: []
+  m_LightProbes: {fileID: 25800000, guid: d9e9e7f3cf05114468dfcb457f7d524b, type: 2}
+  m_LightmapsMode: 1
+  m_BakedAmbientProbeInLinear:
+    sh[ 0]: 0.6169225
+    sh[ 1]: 0.28317776
+    sh[ 2]: 0.14615569
+    sh[ 3]: 0.17901818
+    sh[ 4]: 0.15932044
+    sh[ 5]: 0.15217699
+    sh[ 6]: -0.0055969786
+    sh[ 7]: 0.056719236
+    sh[ 8]: 0.1054412
+    sh[ 9]: 0.66285014
+    sh[10]: 0.3000921
+    sh[11]: 0.1437778
+    sh[12]: 0.1757158
+    sh[13]: 0.16048194
+    sh[14]: 0.15541375
+    sh[15]: -0.0054265503
+    sh[16]: 0.049208295
+    sh[17]: 0.10907092
+    sh[18]: 0.7355113
+    sh[19]: 0.4589183
+    sh[20]: 0.13368753
+    sh[21]: 0.14662449
+    sh[22]: 0.13933976
+    sh[23]: 0.1386209
+    sh[24]: -0.010998085
+    sh[25]: 0.033746842
+    sh[26]: 0.08749823
+  m_LightmappedRendererData:
+  - uvMesh: {fileID: 4300000, guid: ad0510f627d930946bdd4691b694fbfb, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 1
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 0.44360542, y: 0.44360542, z: -0.046414595, w: 0.3031948}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: 73945284dce159244ab4067cb0da8406, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 0
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 1.0096066, y: 1.0096066, z: -0.003943776, w: -0.003943776}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  - uvMesh: {fileID: 4300000, guid: ad0510f627d930946bdd4691b694fbfb, type: 2}
+    terrainDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    terrainChunkDynamicUVST: {x: 0, y: 0, z: 0, w: 0}
+    lightmapIndex: 1
+    lightmapIndexDynamic: 65535
+    lightmapST: {x: 0.44360542, y: 0.44360542, z: -0.046414595, w: -0.046414595}
+    lightmapSTDynamic: {x: 1, y: 1, z: 0, w: 0}
+    explicitProbeSetHash:
+      serializedVersion: 2
+      Hash: 00000000000000000000000000000000
+  m_LightmappedRendererDataIDs:
+  - targetObject: 123
+    targetPrefab: 0
+  - targetObject: 124
+    targetPrefab: 0
+  - targetObject: 125
+    targetPrefab: 0
+  m_EnlightenSceneMapping:
+    m_Renderers: []
+    m_Systems: []
+    m_Probesets: []
+    m_SystemAtlases: []
+    m_TerrainChunks: []
+  m_EnlightenSceneMappingRendererIDs: []
+  m_Lights:
+  - targetObject: 150
+    targetPrefab: 0
+  - targetObject: 151
+    targetPrefab: 0
+  m_LightBakingOutputs:
+  - serializedVersion: 2
+    probeOcclusionLightIndex: -1
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 4
+      mixedLightingMode: 2
+    isBaked: 0
+  - serializedVersion: 2
+    probeOcclusionLightIndex: 0
+    occlusionMaskChannel: -1
+    lightmapBakeMode:
+      lightmapBakeType: 2
+      mixedLightingMode: 2
+    isBaked: 1
+  m_BakedReflectionProbeCubemapCacheFiles: []
+  m_BakedReflectionProbeCubemaps:
+  - {fileID: 8900000, guid: 5e3cde977fe88d04a95ad1b93ddd9bc7, type: 3}
+  m_BakedReflectionProbes: []
+  m_EnlightenData: 556e69747946530000000008352e782e7800323032322e332e3431663100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_EnlightenDataVersion: 112

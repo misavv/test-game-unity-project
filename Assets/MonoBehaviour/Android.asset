@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1443171914, guid: 0a1623943882f9f2394b1b55372d8706, type: 3}
+  m_Name: Android
+  m_EditorClassIdentifier:
+  features:
+  - {fileID: 11400000, guid: ca56e479c53b2e541821ceffcdb3a8fb, type: 2}
+  - {fileID: 11400000, guid: ac20cd3fe5832fa47a0ef92ac89071ee, type: 2}
+  - {fileID: 11400000, guid: d72e0a17cfc17024da8caba948567869, type: 2}
+  - {fileID: 11400000, guid: 0655b97cabdc98e479abbe9fcbf12ade, type: 2}
+  - {fileID: 11400000, guid: 2802bb2060d6b6a43bd48bc03644bb2a, type: 2}
+  - {fileID: 11400000, guid: 69fae12bda6d70345801ef19b7b4f639, type: 2}
+  - {fileID: 11400000, guid: e3eb9bac03bb9e94284c2f75b2728c49, type: 2}
+  - {fileID: 11400000, guid: 30f076f9a06f4704bb78f4d2dc3b5203, type: 2}
+  - {fileID: 11400000, guid: 29ab2c1933c8456409c2e311e48f98a7, type: 2}
+  - {fileID: 11400000, guid: b10d5d877ad3ca542a5c1effb13caace, type: 2}
+  - {fileID: 11400000, guid: 84755e44aec672740b02400f0a36079e, type: 2}
+  - {fileID: 11400000, guid: fb45c08d098ffbf498d0afa78d255573, type: 2}
+  - {fileID: 11400000, guid: 7c25874bc7643c940a905f4b2c98d000, type: 2}
+  - {fileID: 11400000, guid: d328918efade7a549910bde93347080f, type: 2}
+  - {fileID: 11400000, guid: 078484989d98d2e4caf33b58fcf8addb, type: 2}
+  m_renderMode: 1
+  m_depthSubmissionMode: 0
+  m_optimizeBufferDiscards: 0
+  m_symmetricProjection: 0
