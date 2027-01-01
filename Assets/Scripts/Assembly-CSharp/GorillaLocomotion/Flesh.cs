@@ -4,41 +4,31 @@ using UnityEngine;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
 	[RequireComponent(typeof(bl))]
 	public class Flesh : bg<bu>
 	{
 		[Tooltip("hand this close (meter) + grip = grab")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float grabDistance;
 
 		[Tooltip("fall, meter per second per second")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float gravity;
 
 		[Tooltip("throw = hand speed x this")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float throwPower;
 
 		[Tooltip("max throw speed, meter per second")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float maxSpeed;
 
 		[Tooltip("size when it hit floor and walls, meter")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float radius;
 
 		[Tooltip("fall below this height (world y) = back where it was before somebody grabbed it")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float resetY;
 
 		[Tooltip("it always have this rotation (world). dont matter how you hold or throw")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Vector3 lockedRotation;
 
 		[Tooltip("color on placeholder model. white = no change (for your own model)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Color tint;
 
 		private static Flesh cux__BackingField;
@@ -143,7 +133,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -168,7 +157,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}
@@ -177,7 +165,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private static bool Grip(int i)
 		{
 			return false;
@@ -242,7 +229,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -286,7 +272,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDrawGizmosSelected()
 		{
 		}
@@ -298,7 +283,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void LateUpdate()
 		{
 		}

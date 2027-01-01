@@ -5,8 +5,6 @@ using UnityEngine;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public static class Haunt
 	{
 		private static global::Svyaz.RealtimeAvatarManager dzm;
@@ -82,7 +80,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)4)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Clear()
 		{
 		}

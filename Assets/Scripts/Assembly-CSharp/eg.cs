@@ -8,7 +8,6 @@ using UnityEngine;
 
 public class eg : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ef : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int drv;
@@ -49,7 +48,6 @@ public class eg : MonoBehaviour
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -163,7 +161,6 @@ public class eg : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -183,7 +180,6 @@ public class eg : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private GameObject Kid(string n)
 	{
 		return null;

@@ -7,53 +7,36 @@ using OPS.Obfuscator.Attribute;
 using UnityEngine;
 using UnityEngine.Networking;
 
-[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
-[NotObfuscatedCause("Class: Because of some type skipping settings.")]
-[NotObfuscatedCause("Class: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
-[NotObfuscatedCause("Namespace: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
 [DoNotObfuscateClass]
 public static class EncryptedBundleLoader
 {
-	[NotObfuscatedCause("Class: Because of some type skipping settings.")]
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	[CompilerGenerated]
-	[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
 	private sealed class _003CLoadAndOpenScene_003Ed__2 : IEnumerator<object>, IEnumerator, IDisposable
 	{
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private int _003C_003E1__state;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private object _003C_003E2__current;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		public string sceneName;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private byte[] _003Ckey_003E5__2;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private UnityWebRequest _003Creq_003E5__3;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private AssetBundleCreateRequest _003CbundleReq_003E5__4;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		object IEnumerator<object>.Current
 		{
 			[DebuggerHidden]
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			get
 			{
 				return null;
 			}
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		object IEnumerator.Current
 		{
 			[DebuggerHidden]
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			get
 			{
 				return null;
@@ -86,8 +69,6 @@ public static class EncryptedBundleLoader
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -99,7 +80,6 @@ public static class EncryptedBundleLoader
 			return this.MoveNext();
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		[DebuggerHidden]
 		void IDisposable.Dispose()
 		{
@@ -122,7 +102,6 @@ public static class EncryptedBundleLoader
 		{
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		[DebuggerHidden]
 		void IEnumerator.Reset()
 		{
@@ -158,14 +137,11 @@ public static class EncryptedBundleLoader
 		}
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private const string ENCRYPTED_BUNDLE = null;
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static AssetBundle _loadedBundle;
 
 	[IteratorStateMachine(typeof(_003CLoadAndOpenScene_003Ed__2))]
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static IEnumerator LoadAndOpenScene(string sceneName = "Main_Scene")
 	{
 		return null;

@@ -8,13 +8,8 @@ using UnityEngine;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class PlayerList : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-		[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-		[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
 		private class Row
 		{
 			public Transform egm;
@@ -50,43 +45,34 @@ namespace GorillaLocomotion
 
 		private const int ehb = default(int);
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("mute button picture. words are in the picture, code writes nothing")]
 		[Header("mute / report buttons (next to every player, not you)")]
 		public Sprite mute;
 
 		[Tooltip("when muted. empty = mute picture in 'On Color'")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Sprite muted;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("report button picture")]
 		public Sprite report;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("when reported. empty = report picture in 'On Color'")]
 		public Sprite reported;
 
 		[Tooltip("button height (meter). width from the picture. one row of text ~ .032")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float buttonSize;
 
 		[Tooltip("space between mute and report (meter)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float buttonGap;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("muted / reported without own picture = this color")]
 		public Color onColor;
 
 		[Tooltip("ray points at it = this much bigger")]
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float hoverGrow;
 
 		private static bool ehc__BackingField;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public static readonly List<fs> Buttons;
 
 		private static PlayerList ehd;
@@ -213,7 +199,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)0)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Make()
 		{
 		}
@@ -335,7 +320,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -635,7 +619,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)4)]
 		private static void Clear()
 		{

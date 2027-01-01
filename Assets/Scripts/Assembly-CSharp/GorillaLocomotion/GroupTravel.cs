@@ -10,12 +10,9 @@ using UnityEngine.SceneManagement;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	[DefaultExecutionOrder(1000)]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class GroupTravel : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class dh : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dlw;
@@ -112,7 +109,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -154,7 +150,6 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class di : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dlz;
@@ -207,7 +202,6 @@ namespace GorillaLocomotion
 				this.bik();
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -294,7 +288,6 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 		private static string next;
 
 		private static string dmh;
@@ -307,7 +300,6 @@ namespace GorillaLocomotion
 
 		private Vector3? dml;
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		public static void Back(string scene, string room, string code, Vector3? at)
 		{
 		}
@@ -333,7 +325,6 @@ namespace GorillaLocomotion
 		}
 
 		[IteratorStateMachine(typeof(di))]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private IEnumerator Start()
 		{
 			return null;
@@ -410,7 +401,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
 		private static void Hook()
 		{

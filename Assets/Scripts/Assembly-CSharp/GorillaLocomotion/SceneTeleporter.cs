@@ -10,11 +10,8 @@ using UnityEngine.SceneManagement;
 namespace GorillaLocomotion
 {
 	[RequireComponent(typeof(Collider))]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class SceneTeleporter : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class dn : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dne;
@@ -140,7 +137,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -175,24 +171,19 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("scene name to load. must be in File > Build Settings")]
 		public string scene;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("sound when you go, only you hear. empty = nothing")]
 		public AudioClip sound;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float volume;
 
 		[Min(0f)]
 		[Tooltip("wait before load, seconds")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float delay;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("your hands touching it also count. off = only body")]
 		public bool hands;
 
@@ -202,12 +193,10 @@ namespace GorillaLocomotion
 
 		private bool dnk;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -248,7 +237,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Hook()
 		{
 		}
@@ -265,7 +253,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Reset()
 		{
 		}
@@ -299,7 +286,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnTriggerEnter(Collider other)
 		{
 		}

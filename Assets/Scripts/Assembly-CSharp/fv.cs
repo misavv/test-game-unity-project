@@ -9,86 +9,68 @@ public class fv : bg<fw>
 {
 	private static fv ejz__BackingField;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("texture on body of tagged monkey. color go white (1) so texture look like it is. empty = just white")]
 	public Texture taggedTexture;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("how close your hand must be to his body or head, meter")]
 	public float tagRadius;
 
 	[Tooltip("seconds wait after everybody tagged, then new tagger")]
 	[Min(0f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float restartDelay;
 
 	[Min(0f)]
 	[Tooltip("seconds wait when second player come, before first round")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float startDelay;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("somebody get tagged. 3d on him, normal loud if it is you")]
 	[Header("Sounds")]
 	public AudioClip tagSound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("everybody tagged, round over")]
 	public AudioClip roundEndSound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("new tagger picked, round start. empty = no sound")]
 	public AudioClip roundStartSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float volume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	[Tooltip("chance (0-1) that tagged player get replaced by mimic. he fly back to spawn, mimic play tag in his place. need 2+ real players, one mimic at a time")]
 	[Header("Mimic")]
 	public float mimicChance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("seconds mimic play before he vanish. random between x and y")]
 	public Vector2 mimicLife;
 
 	[Min(0f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("when mimic vanish, hangman come for this many random players")]
 	public int hangmanPlayers;
 
 	[Tooltip("mimic prefab name. must be in a Resources folder")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string mimicPrefab;
 
 	[Tooltip("face texture the real player get when mimic replace him. everybody see it. empty = no change")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Texture replacedFace;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("how long he have that face, seconds")]
 	public float faceTime;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(1f)]
 	[Tooltip("player fall in DeathZone: mimic stand in his place this many seconds, with Replaced Face")]
 	public float deathMimicLife;
 
 	[Tooltip("only 1 player in lobby: mimic come by himself after this many seconds alone. random between x and y. 0,0 = never. he dont leave until you tag him or he tag you, then he live Mimic Life like normal")]
 	[Header("Lonely Mimic")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 loneMimicAfter;
 
 	[Tooltip("he spawn this far from you, meter. min, max. try behind you first")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 loneMimicDistance;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("his chance to turn tutor = normal chance x this. .5 = 2 times less")]
 	public float loneTutorChance;
 
@@ -104,7 +86,6 @@ public class fv : bg<fw>
 
 	private readonly Dictionary<int, fk> ekf;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static readonly Dictionary<int, fk> Extra;
 
 	private readonly List<int> ekg;
@@ -221,7 +202,6 @@ public class fv : bg<fw>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -285,7 +265,6 @@ public class fv : bg<fw>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -509,7 +488,6 @@ public class fv : bg<fw>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}

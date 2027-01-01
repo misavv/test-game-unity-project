@@ -6,19 +6,12 @@ using Svyaz;
 public class bn
 {
 	[StructLayout((LayoutKind)0, Size = 1)]
-	[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	public struct ConnectOptions
 	{
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
 	public struct QuickmatchOptions
 	{
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public string[] excludeRoomCodes;
 	}
 

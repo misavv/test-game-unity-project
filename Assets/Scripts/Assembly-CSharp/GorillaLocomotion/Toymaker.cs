@@ -12,11 +12,8 @@ using UnityEngine.Playables;
 namespace GorillaLocomotion
 {
 	[RequireComponent(typeof(bm), typeof(bl))]
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
 	public class Toymaker : bg<cx>
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class cw : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dff;
@@ -155,7 +152,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -175,53 +171,41 @@ namespace GorillaLocomotion
 
 		[Tooltip("his only animation, loop forever no matter what. empty = model Animator do what it want (no model = placeholder wobble)")]
 		[Header("look")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AnimationClip loop;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("animation speed, 1 = normal")]
 		public float animSpeed;
 
 		[Tooltip("walk, meter per second")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Header("move")]
 		public float speed;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("this close to player (meter, flat) = take him")]
 		public float reach;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("cant reach player this many seconds (he hide up high...) = toymaker just appear next to him")]
 		public float blinkAfter;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("colliders on model off in game. he walk by himself, nobody climb on him")]
 		public bool offColliders;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("3d loop on him all the time (music box?). empty = silent")]
 		[Header("sound")]
 		public AudioClip loopSound;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Range(0f, 1f)]
 		public float loopVolume;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("hear loop this far, meter")]
 		public float hear;
 
 		[Tooltip("2d, only player he take hear it")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AudioClip takeSound;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float takeVolume;
 
 		[Tooltip("seconds taken player stand frozen, then new level")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float takeDelay;
 
 		private static Toymaker dfk__BackingField;
@@ -290,7 +274,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -315,7 +298,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -324,7 +306,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private void Walk(Vector3 goal, float dt)
 		{
 		}
@@ -351,7 +332,6 @@ namespace GorillaLocomotion
 			return default;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}
@@ -385,7 +365,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDrawGizmosSelected()
 		{
 		}

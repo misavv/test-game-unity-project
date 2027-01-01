@@ -5,18 +5,14 @@ using UnityEngine;
 public class o : MonoBehaviour
 {
 	[Tooltip("lurker in scene or the prefab, both is ok")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public n lurker;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("spot behind wall where his feet stand. empty = all child of this object")]
 	public Transform[] spots;
 
 	[Tooltip("second between he come, random. count start after he gone")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 delay;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("from player, meter. min and max")]
 	public Vector2 distance;
 
@@ -24,7 +20,6 @@ public class o : MonoBehaviour
 
 	private n clk;
 
-	[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 	private float next;
 
 	private bool cll;
@@ -41,7 +36,6 @@ public class o : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmos()
 	{
 	}
@@ -113,7 +107,6 @@ public class o : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -154,7 +147,6 @@ public class o : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -174,7 +166,6 @@ public class o : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -188,7 +179,6 @@ public class o : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Start()
 	{
 	}

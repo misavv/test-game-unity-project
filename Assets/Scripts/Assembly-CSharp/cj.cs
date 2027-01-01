@@ -4,7 +4,6 @@ using UnityEngine;
 
 public class cj : MonoBehaviour
 {
-	[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 	private static cj current;
 
 	private float czh;
@@ -57,7 +56,6 @@ public class cj : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -131,7 +129,6 @@ public class cj : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

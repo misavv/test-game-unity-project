@@ -7,60 +7,46 @@ using UnityEngine.Events;
 public class dm : MonoBehaviour
 {
 	[Tooltip("key show only if player has this save. same as HeavenGate 'Give'")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string need;
 
 	[Tooltip("picked up = saved with this name, never come back. empty = come back every time map load")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string give;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("key object in scene, NOT this object (child ok). need collider - hand touch = pick up. hidden till it spawn")]
 	public GameObject key;
 
 	[Header("where")]
 	[Tooltip("places it can be, random one. empty = anywhere you can walk on map (need Resources/Tutor)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform[] spots;
 
 	[Tooltip("anywhere mode: meter over ground")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float height;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("at least this far from spawn (meter), if can")]
 	public float awayFromSpawn;
 
 	[Tooltip("at least this far from the player where he is when key appear (meter), if can. spots too")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float awayFromPlayer;
 
 	[Tooltip("spin around, degrees per second. 0 = no")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spin;
 
 	[Header("appear")]
 	[Tooltip("plays at the key when it finally appear. 3d - you hear where. empty = quiet")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip spawnSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spawnVolume;
 
 	[Tooltip("hear it this far, meter (key is at least Away From Player)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spawnHear;
 
 	[Header("pick up")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip pickSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float pickVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("anything else you want when picked")]
 	public UnityEvent onPick;
 
@@ -84,12 +70,10 @@ public class dm : MonoBehaviour
 
 	private bool evn => bjd();
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -187,7 +171,6 @@ public class dm : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

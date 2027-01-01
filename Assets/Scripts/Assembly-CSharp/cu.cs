@@ -8,7 +8,6 @@ using UnityEngine;
 
 public class cu : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private class cr
 	{
 		public string deo;
@@ -20,7 +19,6 @@ public class cu : MonoBehaviour
 		public Vector3? der;
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class cs : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int des;
@@ -73,7 +71,6 @@ public class cu : MonoBehaviour
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -168,7 +165,6 @@ public class cu : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ct : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int dew;
@@ -263,7 +259,6 @@ public class cu : MonoBehaviour
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -320,26 +315,20 @@ public class cu : MonoBehaviour
 	}
 
 	[Tooltip("your key in this scene. touch it = go back")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform key;
 
 	[Tooltip("empty objects where key can be. key go to one random every time. empty list = key stay where it is")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform[] keySpots;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("hand this close to key = you got it, meter")]
 	public float reach;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("2d, when you take key. empty = nothing")]
 	public AudioClip keySound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	public float keyVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("came here not from тихо (test) - key send you here")]
 	public string fallbackScene;
 
@@ -357,12 +346,10 @@ public class cu : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Start()
 	{
 	}
@@ -372,7 +359,6 @@ public class cu : MonoBehaviour
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
@@ -454,7 +440,6 @@ public class cu : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

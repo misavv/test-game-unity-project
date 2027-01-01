@@ -5,7 +5,6 @@ using UnityEngine;
 [DefaultExecutionOrder(10)]
 public class fn : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private class fm
 	{
 		public readonly bool eae;
@@ -33,64 +32,50 @@ public class fn : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Body")]
 	[Tooltip("head over hands when he stand, meter")]
 	public float standHeight;
 
 	[Tooltip("hands to side from head, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float handWidth;
 
 	[Tooltip("one push: hand go from front to back this far, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float stride;
 
 	[Tooltip("pushes per second. x = walk, y = run")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 swings;
 
 	[Tooltip("how high hand lift when it go forward, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float lift;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("big jump: hands push down this far, meter. more = higher")]
 	public float jumpPush;
 
 	[Tooltip("degree per second body can turn")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float turnSpeed;
 
 	[Header("Brain")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("tagged: reach hand for tag when player this close to head, meter")]
 	public float reach;
 
 	[Tooltip("not tagged: run from tagger closer than this, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float fleeDistance;
 
 	[Tooltip("nobody chase him: stay this far from some player. min, max")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 follow;
 
 	[Tooltip("chance of big jump each push when he run (0-1)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	public float jumpiness;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Hidden help")]
 	[Tooltip("steer in air, m/s per second. 0 = only hands")]
 	public float airControl;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("max height he jump up on things, meter")]
 	public float maxClimb;
 
 	[Tooltip("not moving this long when he want to = big jump with help, seconds")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float stuckTime;
 
 	private const float eao = default(float);
@@ -288,7 +273,6 @@ public class fn : MonoBehaviour
 		return 0f;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -369,7 +353,6 @@ public class fn : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
@@ -513,7 +496,6 @@ public class fn : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}

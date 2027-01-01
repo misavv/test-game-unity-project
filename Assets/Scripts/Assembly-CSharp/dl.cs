@@ -9,7 +9,6 @@ using UnityEngine;
 [RequireComponent(typeof(Collider))]
 public class dl : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class dk : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int dmn;
@@ -114,7 +113,6 @@ public class dl : MonoBehaviour
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -174,27 +172,21 @@ public class dl : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("open only if player has this save. same as KeySpawn 'Give'")]
 	public string need;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("map it send you to. must be in File > Build Settings")]
 	public string scene;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("your hands touching it also count. off = only body")]
 	public bool hands;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip sound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	public float volume;
 
 	[Tooltip("seconds from enter to new map. 0 = right away (sound get cut)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float delay;
 
 	private Collider dmq;
@@ -207,7 +199,6 @@ public class dl : MonoBehaviour
 
 	private bool dmu;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -216,7 +207,6 @@ public class dl : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -239,12 +229,10 @@ public class dl : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnTriggerEnter(Collider other)
 	{
 	}
@@ -265,7 +253,6 @@ public class dl : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Reset()
 	{
 	}

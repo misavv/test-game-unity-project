@@ -11,93 +11,72 @@ public class ck : bg<cl>
 {
 	[Header("look")]
 	[Tooltip("box size, meter. never rotates")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector3 size;
 
 	[Tooltip("lines color. default = unity gizmo green")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color color;
 
 	[Tooltip("seen through walls (box and text)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool throughWalls;
 
 	[Tooltip("{0} = meters from you. rich text ok. empty = no text")]
 	[Header("text above")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string text;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color textColor;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how big on your screen: tall like this many meters seen from 1m away. same at any distance")]
 	public float textSize;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("spawn")]
 	[Tooltip("seconds until he come, random (min max). counts from when lobby start, and again after he leave. 0 0 = right away")]
 	public Vector2 every;
 
 	[Tooltip("seconds he roam, then vanish, random (min max). 0 0 = never leave")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 stay;
 
 	[Tooltip("on = random spot on the map where the box fits (new spot every time). off = where this object stands")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool randomSpawn;
 
 	[Tooltip("random spawn: try to be at least this far from every player, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float awayFromPlayers;
 
 	[Header("sound")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("3d, loops from him the whole time he is there. empty = silent")]
 	public AudioClip sound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float soundVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("full volume closer than min, silent farther than max (meter)")]
 	public Vector2 soundDistance;
 
 	[Tooltip("meter per second, the real walk under the lag")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("roam (tutor path grid)")]
 	public float speed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("next point random this far, meter")]
 	public float roamRange;
 
 	[Tooltip("stand still at each point, seconds (random min max)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 pause;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("seconds between position updates, random (min max). bigger = choppier")]
 	[Header("lag")]
 	public Vector2 tick;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("chance every update: freeze, then jump to where it really is")]
 	public float freezeChance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("freeze seconds, random (min max)")]
 	public Vector2 freeze;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	[Tooltip("chance every update: snap back to where it was a moment ago (rubber band)")]
 	public float rubberChance;
 
 	[Tooltip("tiny random offset every update, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float wobble;
 
 	private static readonly CultureInfo czz;
@@ -168,7 +147,6 @@ public class ck : bg<cl>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -179,7 +157,6 @@ public class ck : bg<cl>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmos()
 	{
 	}
@@ -206,7 +183,6 @@ public class ck : bg<cl>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Start()
 	{
 	}
@@ -215,7 +191,6 @@ public class ck : bg<cl>
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Walk(float dt)
 	{
 	}
@@ -260,7 +235,6 @@ public class ck : bg<cl>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -293,7 +267,6 @@ public class ck : bg<cl>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private Vector3 Back(float ago)
 	{
 		return default;
@@ -398,7 +371,6 @@ public class ck : bg<cl>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}

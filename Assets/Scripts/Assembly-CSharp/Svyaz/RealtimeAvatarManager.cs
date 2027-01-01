@@ -6,18 +6,12 @@ using UnityEngine;
 
 namespace Svyaz
 {
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
 	[AddComponentMenu("Svyaz/Realtime Avatar Manager")]
 	[RequireComponent(typeof(global::Svyaz.Realtime))]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
 	public class RealtimeAvatarManager : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-		[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
 		public delegate void AvatarCreatedDestroyed(RealtimeAvatarManager avatarManager, RealtimeAvatar avatar, bool isLocalAvatar);
 
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class bb
 		{
 			public RealtimeAvatar coo;
@@ -47,10 +41,8 @@ namespace Svyaz
 
 		[Tooltip("must be in a Resources folder")]
 		[SerializeField]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		private GameObject _localAvatarPrefab;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		[SerializeField]
 		private RealtimeAvatar.LocalPlayer _localPlayer;
 
@@ -116,7 +108,6 @@ namespace Svyaz
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -316,7 +307,6 @@ namespace Svyaz
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnEnable()
 		{
 		}
@@ -388,7 +378,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDisable()
 		{
 		}
@@ -434,7 +423,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}

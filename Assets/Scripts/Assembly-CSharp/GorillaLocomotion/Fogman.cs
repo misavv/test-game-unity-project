@@ -10,11 +10,8 @@ using UnityEngine.InputSystem.XR;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
 	public class Fogman : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class bx : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int cvk;
@@ -103,7 +100,6 @@ namespace GorillaLocomotion
 			{
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -132,146 +128,113 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Header("look (2d sprite, always face you, see through walls)")]
 		[Tooltip("sprite renderer of fogman (in this prefab). empty = make one")]
 		public SpriteRenderer body;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("his sprite")]
 		public Sprite sprite;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("his sprite from half way of rush")]
 		public Sprite rushSprite;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("how tall, meter")]
 		public float size;
 
 		[Tooltip("his middle this high from your eyes (meter). minus = lower")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float height;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("on = turn only left/right to face you, stand straight. off = tilt up/down too")]
 		public bool upright;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("seen through walls")]
 		public bool throughWalls;
 
 		[Header("1 - breathing (he not here yet)")]
 		[Tooltip("loop, in your head")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AudioClip breathing;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float breathingVolume;
 
 		[Tooltip("seconds from silent to full. then he come")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float breathingTime;
 
 		[Tooltip("while breathing he stand this far (meter, random min max), glued to you: you move - he move the same. 0 = not seen while breathing")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Vector2 far;
 
 		[Tooltip("on = all other sounds (players, music, monsters) gone already while breathing. off = gone when he appear")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public bool quietWhileBreathing;
 
 		[Header("2 - he come (behind you)")]
 		[Tooltip("meter behind you, random (min, max)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Vector2 behind;
 
 		[Tooltip("degree left/right from straight behind you, random")]
 		[Range(0f, 90f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float spread;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Range(0f, 1f)]
 		[Tooltip("crackle and rush sound: 0 = in your head, 1 = from him (louder when close)")]
 		public float spatial;
 
 		[Range(1f, 60f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("you look at him this close (degree from middle of your view) = he got you")]
 		public float lookAngle;
 
 		[Tooltip("you never look at him this many seconds = he leave. 0 = wait forever")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float giveUp;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Header("3 - camera stuck on him")]
 		[Tooltip("when you look at him and your camera lock on him (not when he appear)")]
 		public AudioClip crackle;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float crackleVolume;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("seconds your view take to snap onto him")]
 		public float snapTime;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("seconds he walk to you slowly before rush")]
 		public float stare;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("how fast he come closer while you stare, meter per second. 0 = he just stand there")]
 		public float approachSpeed;
 
 		[Tooltip("meter per second")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Header("4 - rush")]
 		public float rushSpeed;
 
 		[Tooltip("when he start run")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AudioClip rush;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float rushVolume;
 
 		[Tooltip("he this close to your eyes = got you, teleport (meter)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float reach;
 
 		[Tooltip("in your head, right when he got you and you land in the new place")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AudioClip caught;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float caughtVolume;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("on your screen right when he got you, over everything. no sound. empty = nothing")]
 		public Sprite caughtImage;
 
 		[Tooltip("seconds the image stay, then gone")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float caughtImageTime;
 
 		[Tooltip("1 = fill your whole view, less = smaller in the middle")]
 		[Range(0.1f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float caughtImageSize;
 
 		[Header("console (bottom left while camera stuck)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public ch.Settings console;
 
 		private float cvr__BackingField;
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 		private static Fogman current;
 
 		private static bool cvs;
@@ -464,7 +427,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void LateUpdate()
 		{
 		}
@@ -529,7 +491,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Start()
 		{
 		}
@@ -604,7 +565,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}

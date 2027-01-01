@@ -7,56 +7,43 @@ public class bs : MonoBehaviour
 {
 	[Tooltip("what to cover. empty = this object (all its renderers)")]
 	[Header("what")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform target;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("on = cover box of Size instead of renderers (also used when it has no renderers)")]
 	public bool useSize;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("meter, around target (turns with it)")]
 	public Vector3 size;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("box bigger than thing on screen. 1 = exact")]
 	public float scale;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("added to each side, degrees of view. tiny far thing still get a box")]
 	public float margin;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color color;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("hand-edited lag")]
 	[Tooltip("how many times per second the 'editor' move the box. less = more choppy")]
 	public float editsPerSecond;
 
 	[Range(0.05f, 1f)]
 	[Tooltip("each edit close this much of the gap. less = more lag")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float follow;
 
 	[Tooltip("max chase speed, degrees of view per second. fast camera = box fall behind")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxSpeed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("random shake each edit, part of box size")]
 	public float wobble;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("size change each lag, +- part. 0.1 = up to 10% bigger/smaller, width and height apart")]
 	public float sizeJitter;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("hide")]
 	[Tooltip("thing behind a wall = no box (else box show where it is through walls)")]
 	public bool hideBehindWalls;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public LayerMask walls;
 
 	private static readonly RaycastHit[] css;
@@ -77,7 +64,6 @@ public class bs : MonoBehaviour
 
 	private float cta;
 
-	[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 	private float next;
 
 	private float ctb;
@@ -103,7 +89,6 @@ public class bs : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}
@@ -123,7 +108,6 @@ public class bs : MonoBehaviour
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnEnable()
 	{
 	}
@@ -141,7 +125,6 @@ public class bs : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDisable()
 	{
 	}
@@ -195,7 +178,6 @@ public class bs : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -250,7 +232,6 @@ public class bs : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}

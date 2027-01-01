@@ -11,51 +11,32 @@ using UnityEngine.SceneManagement;
 
 namespace Svyaz
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
 	[AddComponentMenu("Svyaz/Realtime")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
 	[DefaultExecutionOrder(-100)]
 	public class Realtime : MonoBehaviour
 	{
 		[Serializable]
-		[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
-		[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-		[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-		[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
 		public class JoinRoomOnStartOptions
 		{
-			[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 			public enum y
 			{
-				[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-				[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 				RoomName,
-				[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-				[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 				NextAvailableRoom,
-				[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-				[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 				OfflineRoom
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			[SerializeField]
 			private bool _enabled;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			[SerializeField]
 			private y _mode;
 
 			[SerializeField]
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			private string _roomName;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			[SerializeField]
 			private string _roomGroupName;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			[SerializeField]
 			private int _roomCapacity;
 
@@ -278,28 +259,19 @@ namespace Svyaz
 			}
 		}
 
-		[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-		[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		public struct InstantiateOptions
 		{
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			public bool ownedByClient;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			public bool preventOwnershipTakeover;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			public bool destroyWhenOwnerLeaves;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			public bool destroyWhenLastClientLeaves;
 
-			[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 			public global::Svyaz.Realtime useInstance;
 		}
 
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		internal sealed class z
 		{
 			public global::Svyaz.Realtime cmf;
@@ -325,23 +297,18 @@ namespace Svyaz
 			public bool cmp;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public static readonly InstantiateOptions Defaults;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		[SerializeField]
 		[Tooltip("join by itself on Start. most maps: OFF (GroupTravel does it, with version)")]
 		private JoinRoomOnStartOptions _joinRoomOnStartOptions;
 
 		[Tooltip("relay ip:port. empty = from gist server.txt (normal)")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public string server;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("move updates per second (avatars, RealtimeTransform)")]
 		public float sendRate;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public static string gistServer;
 
 		private static global::Svyaz.Realtime cmq__BackingField;
@@ -853,7 +820,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -925,7 +891,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -966,7 +931,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void LateUpdate()
 		{
 		}
@@ -1193,7 +1157,7 @@ namespace Svyaz
 			return null;
 		}
 
-		private void cmw(int a, NetDataReader b)
+		private void cmw__m(int a, NetDataReader b)
 		{
 		}
 
@@ -1409,7 +1373,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnEnable()
 		{
 		}
@@ -1493,7 +1456,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}
@@ -1604,7 +1566,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
 		private static void Hook()
 		{
@@ -1782,7 +1743,6 @@ namespace Svyaz
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Start()
 		{
 		}

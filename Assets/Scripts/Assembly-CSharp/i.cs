@@ -7,35 +7,25 @@ using UnityEngine.UI;
 public class i : MonoBehaviour, IBeginDragHandler, IEventSystemHandler, IDragHandler, IEndDragHandler
 {
 	[Serializable]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
 	public class PuzzleTarget
 	{
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public Image image;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public Sprite changedSprite;
 
 		[HideInInspector]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public bool activated;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Targets")]
 	public PuzzleTarget[] targets;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Completion")]
 	public GameObject puzzleRoot;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public GameObject finalImage;
 
 	[Header("Drag Settings")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool returnToStartOnRelease;
 
 	private RectTransform ckg;
@@ -62,14 +52,10 @@ public class i : MonoBehaviour, IBeginDragHandler, IEventSystemHandler, IDragHan
 	{
 	}
 
-	[NotObfuscatedCause("Method is in group that has external definition (is in some assembly that gets not obfuscated).")]
-	[NotObfuscatedCause("Some other Method in the Method group getting skipped.")]
 	public void OnDrag(PointerEventData eventData)
 	{
 	}
 
-	[NotObfuscatedCause("Method is in group that has external definition (is in some assembly that gets not obfuscated).")]
-	[NotObfuscatedCause("Some other Method in the Method group getting skipped.")]
 	public void OnBeginDrag(PointerEventData eventData)
 	{
 	}
@@ -122,8 +108,6 @@ public class i : MonoBehaviour, IBeginDragHandler, IEventSystemHandler, IDragHan
 	{
 	}
 
-	[NotObfuscatedCause("Some other Method in the Method group getting skipped.")]
-	[NotObfuscatedCause("Method is in group that has external definition (is in some assembly that gets not obfuscated).")]
 	public void OnEndDrag(PointerEventData eventData)
 	{
 	}
@@ -148,7 +132,6 @@ public class i : MonoBehaviour, IBeginDragHandler, IEventSystemHandler, IDragHan
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}

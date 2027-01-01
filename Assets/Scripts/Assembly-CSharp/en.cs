@@ -9,106 +9,82 @@ using UnityEngine;
 public class en : bg<eo>
 {
 	[Tooltip("seconds between glitches, random (min, max). for whole lobby - more players = each one less often")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("when")]
 	public Vector2 every;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("only 1 player in lobby = glitches this many times more often")]
 	public float aloneRate;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how often this one compare to others. 0 = never")]
 	[Header("ghost sprite")]
 	public float spriteWeight;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("random one of this. billboard, always look at you")]
 	public Texture2D[] sprites;
 
 	[Tooltip("spawn where player camera was this many seconds ago")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spriteAgo;
 
 	[Tooltip("height, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spriteSize;
 
 	[Tooltip("how long it stay, seconds")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spriteLife;
 
 	[Tooltip("other textures for glitchy sprite")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Texture2D[] altSprites;
 
 	[Tooltip("chance (0-1) sprite spawn with random texture from Alt Sprites")]
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float altStartChance;
 
 	[Tooltip("chance (0-1) every second it turn into random Alt Sprites texture. only once")]
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float altSwapChance;
 
 	[Header("t pose")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how often this one compare to others. 0 = never")]
 	public float tposeWeight;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("body mesh name in model")]
 	public string bodyMesh;
 
 	[Tooltip("face mesh name in model")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string faceMesh;
 
 	[Tooltip("chance spawn without body. without body and without face never same time")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 0.5f)]
 	public float noBodyChance;
 
 	[Tooltip("chance spawn without face")]
 	[Range(0f, 0.5f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float noFaceChance;
 
 	[Tooltip("how long it stay, seconds")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float tposeLife;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("up from player, meter. 0 = right inside him")]
 	public float tposeLift;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("degree per second. 360 = 1 turn per second. insane = 2000+")]
 	[Header("taken by tiho (spin)")]
 	public float spinSpeed;
 
 	[Tooltip("shaking while spin, meter. 0 = no shake")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spinShake;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("loop sound from it, 3d. empty = generated glitch noise")]
 	public AudioClip spinSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spinVolume;
 
 	[Tooltip("hear it this far, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spinHear;
 
 	[Tooltip("max seconds it stay. he come back from lair = gone right away. he quit game in lair = gone after this")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float spinLife;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static readonly List<en> all;
 
 	private static readonly Dictionary<int, GameObject> dvg;
@@ -155,7 +131,6 @@ public class en : bg<eo>
 
 	public static en ewu => brc();
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -246,7 +221,6 @@ public class en : bg<eo>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -307,7 +281,6 @@ public class en : bg<eo>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Ghost(Vector3 pos, int v, int start, int at, int to)
 	{
 	}
@@ -483,7 +456,6 @@ public class en : bg<eo>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDisable()
 	{
 	}
@@ -533,7 +505,6 @@ public class en : bg<eo>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnEnable()
 	{
 	}

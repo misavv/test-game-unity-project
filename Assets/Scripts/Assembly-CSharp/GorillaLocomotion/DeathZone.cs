@@ -9,12 +9,9 @@ using UnityEngine.SceneManagement;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	[RequireComponent(typeof(Collider))]
 	public class DeathZone : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class dg : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dlp;
@@ -115,7 +112,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -161,28 +157,22 @@ namespace GorillaLocomotion
 		}
 
 		[Tooltip("scene where dead player go. must be in File > Build Settings")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public string scene;
 
 		[Tooltip("where your mimic appear. empty = where you spawned in this map")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Transform mimicSpot;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		[Tooltip("wait before scene change, seconds. so mimic info have time to go to others")]
 		[Min(0.2f)]
 		public float delay;
 
 		[Tooltip("sound when you die, only you hear. empty = nothing")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public AudioClip sound;
 
 		[Range(0f, 1f)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public float volume;
 
 		[Tooltip("your hands touching it also kill. off = only body")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public bool hands;
 
 		private static bool dlt;
@@ -191,7 +181,6 @@ namespace GorillaLocomotion
 
 		private static readonly List<Collider> dlv;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnTriggerEnter(Collider other)
 		{
 		}
@@ -200,18 +189,15 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnEnable()
 		{
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Hook()
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -227,7 +213,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Reset()
 		{
 		}
@@ -259,7 +244,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDisable()
 		{
 		}

@@ -38,7 +38,7 @@ public abstract class bh
 		return false;
 	}
 
-	protected bj<a> ot<a>(int a, Action<a> b = null, bool c = true)
+	protected bj<T> ot<T>(int a, Action<T> b = null, bool c = true)
 	{
 		return null;
 	}

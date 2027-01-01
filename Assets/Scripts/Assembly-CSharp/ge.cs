@@ -21,7 +21,6 @@ public static class ge
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	[Conditional("UNITY_EDITOR")]
 	public static void Box(Bounds b, float grow, Color col, string label = null)
 	{

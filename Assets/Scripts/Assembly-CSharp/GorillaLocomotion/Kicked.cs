@@ -3,10 +3,6 @@ using UnityEngine;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
 	public class Kicked : MonoBehaviour
 	{
 		private const float dzq = default(float);
@@ -33,7 +29,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
 		private static void Boot()
 		{

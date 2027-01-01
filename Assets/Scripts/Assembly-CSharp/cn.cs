@@ -8,7 +8,6 @@ using UnityEngine;
 public class cn : MonoBehaviour
 {
 	[Tooltip("tutor prefab. all his settings is there. empty = Resources/Tutor")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Tutor prefab;
 
 	private fl dbx;
@@ -23,7 +22,6 @@ public class cn : MonoBehaviour
 
 	private readonly Dictionary<RealtimeAvatar, be> dcc;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -78,7 +76,6 @@ public class cn : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

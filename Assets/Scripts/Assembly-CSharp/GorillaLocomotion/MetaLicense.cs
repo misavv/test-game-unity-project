@@ -10,31 +10,18 @@ using UnityEngine.Networking;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of some type skipping settings.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
 	[DoNotObfuscateClass]
-	[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class MetaLicense : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-		[NotObfuscatedCause("Class: Because of some type skipping settings.")]
 		[CompilerGenerated]
 		private sealed class _003CBye_003Ed__6 : IEnumerator<object>, IEnumerator, IDisposable
 		{
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private int _003C_003E1__state;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private object _003C_003E2__current;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			object IEnumerator<object>.Current
 			{
-				[NotObfuscatedCause("Because of some type skipping settings.")]
 				[DebuggerHidden]
 				get
 				{
@@ -42,11 +29,9 @@ namespace GorillaLocomotion
 				}
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			object IEnumerator.Current
 			{
 				[DebuggerHidden]
-				[NotObfuscatedCause("Because of some type skipping settings.")]
 				get
 				{
 					return null;
@@ -90,12 +75,10 @@ namespace GorillaLocomotion
 			}
 
 			[DebuggerHidden]
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			void IDisposable.Dispose()
 			{
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			[DebuggerHidden]
 			void IEnumerator.Reset()
 			{
@@ -113,8 +96,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -147,39 +128,28 @@ namespace GorillaLocomotion
 		}
 
 		[CompilerGenerated]
-		[NotObfuscatedCause("Class: Because of some type skipping settings.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
-		[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
 		private sealed class _003CFree_003Ed__4 : IEnumerator<object>, IEnumerator, IDisposable
 		{
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private int _003C_003E1__state;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private object _003C_003E2__current;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			public MetaLicense _003C_003E4__this;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private UnityWebRequest _003Cr_003E5__2;
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			object IEnumerator<object>.Current
 			{
 				[DebuggerHidden]
-				[NotObfuscatedCause("Because of some type skipping settings.")]
 				get
 				{
 					return null;
 				}
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			object IEnumerator.Current
 			{
 				[DebuggerHidden]
-				[NotObfuscatedCause("Because of some type skipping settings.")]
 				get
 				{
 					return null;
@@ -193,7 +163,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private void _003C_003Em__Finally1()
 			{
 			}
@@ -223,7 +192,6 @@ namespace GorillaLocomotion
 				return false;
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			[DebuggerHidden]
 			void IDisposable.Dispose()
 			{
@@ -244,8 +212,6 @@ namespace GorillaLocomotion
 				return false;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -262,7 +228,6 @@ namespace GorillaLocomotion
 				return false;
 			}
 
-			[NotObfuscatedCause("Because of some type skipping settings.")]
 			[DebuggerHidden]
 			void IEnumerator.Reset()
 			{
@@ -310,10 +275,8 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private const string Switch = null;
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private const string Over = null;
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
@@ -327,27 +290,21 @@ namespace GorillaLocomotion
 		}
 
 		[IteratorStateMachine(typeof(_003CFree_003Ed__4))]
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private IEnumerator Free()
 		{
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Start()
 		{
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
-		[NotObfuscatedCause("Because of some type skipping settings.")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Boot()
 		{
 		}
 
 		[IteratorStateMachine(typeof(_003CBye_003Ed__6))]
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private IEnumerator Bye()
 		{
 			return null;
@@ -409,7 +366,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of some type skipping settings.")]
 		private void Got(Message m)
 		{
 		}

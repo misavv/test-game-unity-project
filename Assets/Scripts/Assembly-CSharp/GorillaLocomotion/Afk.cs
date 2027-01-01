@@ -10,12 +10,9 @@ using UnityEngine.SceneManagement;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	[RequireComponent(typeof(global::Svyaz.Realtime))]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class Afk : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class eb : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int dpu;
@@ -78,7 +75,6 @@ namespace GorillaLocomotion
 			{
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -212,7 +208,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnApplicationPause(bool paused)
 		{
 		}
@@ -222,7 +217,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
 		private static void Hook()
 		{
@@ -262,7 +256,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -277,7 +270,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private void Back()
 		{
 		}
@@ -328,7 +320,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}

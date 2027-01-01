@@ -5,86 +5,63 @@ using UnityEngine;
 [DisallowMultipleComponent]
 public class n : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private enum k
 	{
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 		Lurk,
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 		Flee,
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		Charge
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Model")]
 	public Animator animator;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("head bone of HIM, inside his model (not the camera!). empty = he find it by himself")]
 	public Transform head;
 
 	[Tooltip("state name in animator. he stand and run away with this one")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string idleState;
 
 	[Tooltip("state name in animator. when he go fly at you")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string chargeState;
 
 	[Tooltip("how much head is turning to you, degree")]
 	[Range(0f, 90f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float headTurn;
 
 	[Header("Spotted")]
 	[Tooltip("part of your real view (headset eyes) where he get noticed. 1 = all view to the edge, 0.3 = only middle")]
 	[Range(0.1f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float noticeArea;
 
 	[Tooltip("seconds you look until he know he is seen")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float noticeTime;
 
 	[Tooltip("chance he jump you. rest is he run away")]
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float chargeChance;
 
 	[Tooltip("nobody see him this many second -> he leave quiet when you not look")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float lurkTime;
 
 	[Tooltip("what is blocking the view (wall). no put Player layer here")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public LayerMask blockers;
 
 	[Header("Run Away")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("meter per second")]
 	public float fleeSpeed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("after this many second he gone anyway")]
 	public float fleeMaxTime;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("meter per second. go through everything")]
 	[Header("Charge")]
 	public float chargeSpeed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("his head this close to yours -> he gone, sound stop")]
 	public float catchDistance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioSource screamSource;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip[] screams;
 
 	private k clc;
@@ -122,7 +99,6 @@ public class n : MonoBehaviour
 		return default;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -291,7 +267,6 @@ public class n : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}
@@ -313,7 +288,6 @@ public class n : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
@@ -323,7 +297,6 @@ public class n : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Face()
 	{
 	}

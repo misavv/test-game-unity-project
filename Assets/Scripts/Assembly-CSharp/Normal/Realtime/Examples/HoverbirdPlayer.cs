@@ -3,11 +3,8 @@ using UnityEngine;
 
 namespace Normal.Realtime.Examples
 {
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : The class or base class contains some serializeable fields and the 'Serialize Fields' settings is deactivated.")]
 	public class HoverbirdPlayer : MonoBehaviour
 	{
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public Transform cameraTarget;
 
 		private float enk;
@@ -25,7 +22,6 @@ namespace Normal.Realtime.Examples
 		private Rigidbody enq;
 
 		[SerializeField]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		private Transform _character;
 
 		private RealtimeView enr;
@@ -61,7 +57,6 @@ namespace Normal.Realtime.Examples
 			return default;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Awake()
 		{
 		}
@@ -114,7 +109,6 @@ namespace Normal.Realtime.Examples
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void FixedUpdate()
 		{
 		}
@@ -162,7 +156,6 @@ namespace Normal.Realtime.Examples
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -211,7 +204,6 @@ namespace Normal.Realtime.Examples
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Start()
 		{
 		}

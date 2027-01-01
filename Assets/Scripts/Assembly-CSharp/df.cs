@@ -7,115 +7,89 @@ using UnityEngine.XR;
 
 public class df : MonoBehaviour
 {
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("on right hand. off = left. only when both controllers on (or none, pc). one controller on = always that hand")]
 	[Header("on hand")]
 	public bool rightHand;
 
 	[Tooltip("from hand, meter, world")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector3 offset;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("coordinates always turn to your eyes. off = locked rotation of THIS object (look where blue arrow point). cube always locked")]
 	public bool faceCamera;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("your model for the coordinates, with TextMeshPro inside. empty = just text. blue arrow of model = away from your eyes")]
 	public GameObject display;
 
 	[Tooltip("made text only: letter size")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float textSize;
 
 	[Min(0f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("made text only: resolution, pixels wide. small = chunky pixels. 0 = sharp normal text")]
 	public int pixels;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color textColor;
 
 	[Tooltip("counted from where you spawned (0 0 0). {0} {1} = your x z, {2} {3} = go to x z, {4} = reached, {5} = need, {6} {7} = your height, go to height. everything else = text as is. change in play = see it right away, but play mode changes dont save")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string format;
 
 	[Tooltip("how many points to reach")]
 	[Header("points")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(1f)]
 	public int targets;
 
 	[Tooltip("new point this far from you, meter (min, max)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 distance;
 
 	[Tooltip("this close (meter, flat) = reached")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float reach;
 
 	[Tooltip("new point not higher or lower than you more than this, meter (no roofs, no holes)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxHeight;
 
 	[Tooltip("2d, point reached. empty = generated beep")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip beep;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float beepVolume;
 
 	[Header("cube")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("your cube, OFF in scene. empty = made cube")]
 	public GameObject cube;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("made cube only: size, meter")]
 	public float cubeSize;
 
 	[Tooltip("made cube only: material. unlit = glow. empty = default")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Material cubeMaterial;
 
 	[Tooltip("gif: images in order, loop")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Texture2D[] frames;
 
 	[Tooltip("seconds per image")]
 	[Min(0.02f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float frameTime;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("loop from cube. empty = generated hum")]
 	public AudioClip hum;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float startVolume;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxVolume;
 
 	[Tooltip("look at cube this many seconds (random min, max) - then louder and louder, no stop")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 lookDelay;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("cube this close to middle of view (degree) = you look at it")]
 	public float lookAngle;
 
 	[Tooltip("seconds from start volume to max volume")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0.1f)]
 	public float rampTime;
 
 	[Header("end")]
 	[Tooltip("max volume = you go here. must be in File > Build Settings")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string scene;
 
 	private static df dkh__BackingField;
@@ -214,7 +188,6 @@ public class df : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private bool Right()
 	{
 		return false;
@@ -224,7 +197,6 @@ public class df : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -246,12 +218,10 @@ public class df : MonoBehaviour
 		return false;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Cube(Transform eye)
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -481,7 +451,6 @@ public class df : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}
@@ -527,7 +496,6 @@ public class df : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmos()
 	{
 	}

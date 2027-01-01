@@ -4,20 +4,16 @@ using UnityEngine;
 
 public class eu : MonoBehaviour
 {
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("layer of body. must be in Locomotion Enabled Layers of player, or hands go through him. 0 = Default")]
 	public int layer;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("only if no local player found. normal it copy Capsule from your rig")]
 	public float radius;
 
 	[Tooltip("only if no local player found. normal it copy Capsule from your rig")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float height;
 
 	[Tooltip("only if no local player found. from head, rig Capsule have (0, -0.24, -0.06)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector3 offset;
 
 	private Transform dwe;
@@ -53,7 +49,6 @@ public class eu : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}
@@ -68,7 +63,6 @@ public class eu : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
@@ -97,7 +91,6 @@ public class eu : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Start()
 	{
 	}

@@ -6,13 +6,8 @@ using UnityEngine;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class ModPanel : MonoBehaviour
 	{
-		[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
-		[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private class Row
 		{
 			public int edl;
@@ -30,7 +25,6 @@ namespace GorillaLocomotion
 			public string edr;
 		}
 
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class fp
 		{
 			public Transform eds;
@@ -78,7 +72,6 @@ namespace GorillaLocomotion
 
 		private const float eei = default(float);
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public static readonly List<fs> Buttons;
 
 		private static bool eej__BackingField;
@@ -199,7 +192,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)0)]
 		private static void Make()
 		{
@@ -248,7 +240,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private Transform Head(int id)
 		{
 			return null;
@@ -259,7 +250,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void LateUpdate()
 		{
 		}
@@ -429,7 +419,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private SpriteRenderer Box(string name, Transform parent, Color c, Material m)
 		{
 			return null;
@@ -441,7 +430,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)4)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Clear()
 		{
 		}
@@ -502,7 +490,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private TextMesh Text(string name, Transform parent, TextAnchor anchor)
 		{
 			return null;

@@ -4,8 +4,6 @@ using UnityEngine;
 
 namespace Svyaz
 {
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
 	internal static class Wire
 	{
 		public const string csb = null;

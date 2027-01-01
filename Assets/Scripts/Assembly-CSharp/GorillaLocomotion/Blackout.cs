@@ -4,13 +4,10 @@ using UnityEngine.UI;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
 	public class Blackout : MonoBehaviour
 	{
 		private const int csh = default(int);
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 		private static Blackout current;
 
 		private Camera csi;
@@ -45,7 +42,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}
@@ -58,7 +54,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}

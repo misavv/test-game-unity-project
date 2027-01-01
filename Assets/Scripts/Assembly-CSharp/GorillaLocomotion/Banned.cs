@@ -6,13 +6,8 @@ using UnityEngine.SceneManagement;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because the type might be a type called through reflection.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class Banned : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private class ee
 		{
 			public int dqu;
@@ -44,7 +39,6 @@ namespace GorillaLocomotion
 
 		private int drh;
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 		private float next;
 
 		private float dri;
@@ -133,7 +127,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void OnDestroy()
 		{
 		}
@@ -172,7 +165,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Boot()
 		{
 		}
@@ -200,7 +192,6 @@ namespace GorillaLocomotion
 			return null;
 		}
 
-		[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 		private static double Left()
 		{
 			return 0.0;
@@ -239,7 +230,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void LateUpdate()
 		{
 		}
@@ -279,7 +269,6 @@ namespace GorillaLocomotion
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		private void Update()
 		{
 		}

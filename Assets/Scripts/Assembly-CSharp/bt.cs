@@ -58,7 +58,6 @@ public class bt : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private static void Face(Transform x, float k)
 	{
 	}
@@ -72,7 +71,6 @@ public class bt : MonoBehaviour
 		return 0f;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -184,7 +182,6 @@ public class bt : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}

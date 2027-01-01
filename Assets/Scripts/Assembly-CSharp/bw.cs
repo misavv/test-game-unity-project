@@ -12,7 +12,6 @@ using UnityEngine.UI;
 
 public class bw : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class bv : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int cuc;
@@ -107,7 +106,6 @@ public class bw : MonoBehaviour
 			this.sn();
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -131,60 +129,46 @@ public class bw : MonoBehaviour
 	}
 
 	[Tooltip("where food sit. empty = plate + 5cm up")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform foodPoint;
 
 	[Tooltip("food this close to plate (meter, flat) = on plate")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float radius;
 
 	[Tooltip("where baby stand to eat. empty = 1m in front of plate (blue arrow)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform eatSpot;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("where baby come from. empty = far edge of map, auto")]
 	public Transform[] babySpawns;
 
 	[Tooltip("flesh appear only inside this trigger (box/sphere/capsule), random place on ground in it. many = random one. box must touch ground. empty = use Flesh Spots")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Collider[] fleshAreas;
 
 	[Tooltip("where flesh can appear (exact points). used if no Flesh Areas. empty = random place on map")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform[] fleshSpots;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("settings of event, baby, end of world. empty = Resources/Jesus Baby")]
 	public cm baby;
 
 	[Header("goal")]
 	[Tooltip("baby fed this many times = when he finish eat last time everybody go to Scene. 0 = never")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	public int feedsToGo;
 
 	[Tooltip("scene name to load. must be in File > Build Settings")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string scene;
 
 	[Tooltip("legacy Text (not TextMeshPro) that show how many times baby ate. empty = nothing")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Text text;
 
 	[Tooltip("{0} = fed, {1} = goal")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string format;
 
 	[Tooltip("2d, everybody hear when baby finish eat last time. empty = nothing")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip doneSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float doneVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("seconds after he finish eat, then everybody load scene")]
 	public float delay;
@@ -257,7 +241,6 @@ public class bw : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
@@ -283,7 +266,6 @@ public class bw : MonoBehaviour
 		return default;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -404,7 +386,6 @@ public class bw : MonoBehaviour
 		return 0f;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -468,7 +449,6 @@ public class bw : MonoBehaviour
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}

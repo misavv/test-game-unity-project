@@ -9,11 +9,8 @@ using UnityEngine.Networking;
 
 namespace GorillaLocomotion
 {
-	[NotObfuscatedCause("Class: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 	public class VersionCheck : MonoBehaviour
 	{
-		[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 		private sealed class fx : IEnumerator<object>, IEnumerator, IDisposable
 		{
 			private int ekz;
@@ -82,7 +79,6 @@ namespace GorillaLocomotion
 				return null;
 			}
 
-			[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 			private bool MoveNext()
 			{
 				return false;
@@ -171,7 +167,6 @@ namespace GorillaLocomotion
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 		public const string Gist = null;
 
 		private const string ele = null;
@@ -284,7 +279,6 @@ namespace GorillaLocomotion
 		}
 
 		[RuntimeInitializeOnLoadMethod((RuntimeInitializeLoadType)1)]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Has RuntimeInitializeOnLoadMethodAttribute.")]
 		private static void Boot()
 		{
 		}
@@ -308,7 +302,6 @@ namespace GorillaLocomotion
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 		[IteratorStateMachine(typeof(fx))]
 		private IEnumerator Start()
 		{

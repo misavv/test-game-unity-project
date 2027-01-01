@@ -8,43 +8,33 @@ using UnityEngine;
 public class du : bg<dy>
 {
 	[Tooltip("hand this close (meter) + grip = grab")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float grabDistance;
 
 	[Tooltip("fall, meter per second per second")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float gravity;
 
 	[Tooltip("throw = hand speed x this")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float throwPower;
 
 	[Tooltip("max throw speed, meter per second")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxSpeed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("size when it hit floor and walls, meter")]
 	public float radius;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("fall below this height (world y) = back where it was before somebody grabbed it")]
 	public float resetY;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("colliders on toy off in game. fake physics dont need them, and your hand dont climb on toy you hold")]
 	public bool offColliders;
 
 	[Tooltip("seconds in box, then toy gone (hidden, box still count it). -1 = stay in box")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float vanishAfter;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("moved off its spot and nobody grab it this many seconds = back to closest free toy spot. 0 = never")]
 	public float respawnAfter;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static readonly List<du> all;
 
 	private static readonly du[] doi;
@@ -136,7 +126,6 @@ public class du : bg<dy>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void LateUpdate()
 	{
 	}
@@ -211,7 +200,6 @@ public class du : bg<dy>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDisable()
 	{
 	}
@@ -234,7 +222,6 @@ public class du : bg<dy>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnEnable()
 	{
 	}
@@ -297,7 +284,6 @@ public class du : bg<dy>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -306,7 +292,6 @@ public class du : bg<dy>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}
@@ -316,7 +301,6 @@ public class du : bg<dy>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -330,7 +314,6 @@ public class du : bg<dy>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private static bool Grip(int i)
 	{
 		return false;

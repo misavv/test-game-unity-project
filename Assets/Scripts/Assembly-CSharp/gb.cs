@@ -9,21 +9,13 @@ using UnityEngine.XR;
 
 public class gb : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	public enum fz
 	{
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		Off,
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
 		Smooth,
-		[NotObfuscatedCause("Because of the 'Obfuscate enum values' setting.")]
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		Snap
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ga : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int elu;
@@ -54,7 +46,6 @@ public class gb : MonoBehaviour
 			}
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -163,15 +154,12 @@ public class gb : MonoBehaviour
 	}
 
 	[Tooltip("smooth: degree per second, stick all the way")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float speed;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("snap: degree per flick")]
 	public float snapAngle;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float deadZone;
 
 	private static fz elz__BackingField;
@@ -211,7 +199,6 @@ public class gb : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -270,7 +257,6 @@ public class gb : MonoBehaviour
 		return (fz)0;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}

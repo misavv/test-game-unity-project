@@ -7,20 +7,16 @@ using UnityEngine;
 public class ci : MonoBehaviour
 {
 	[Tooltip("seconds between fogman, random (min, max)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 every;
 
 	[Tooltip("need this many players in lobby")]
 	[Min(1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public int minPlayers;
 
 	[Tooltip("he got you = you land on one of these, random. empty = spawn")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Transform[] points;
 
 	[Tooltip("settings + look of fogman. empty = Resources/Fogman")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Fogman fogman;
 
 	private Svyaz.RealtimeAvatarManager czd;
@@ -35,7 +31,6 @@ public class ci : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -44,7 +39,6 @@ public class ci : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

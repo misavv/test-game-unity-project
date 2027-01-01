@@ -1,22 +1,14 @@
 using OPS.Obfuscator.Attribute;
 
 [DoNotObfuscateClass]
-[NotObfuscatedCause("Class: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
-[NotObfuscatedCause("Class: Because of some type skipping settings.")]
-[NotObfuscatedCause("Namespace: Because of compatibility component: Obfuscator - Compatibility : Has the DoNotObfuscateClassAttribute.")]
-[NotObfuscatedCause("Namespace: Because of some type skipping settings.")]
 public static class CryptoHelper
 {
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static readonly byte[] _pA;
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static readonly byte[] _pB;
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static readonly byte[] _pC;
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static readonly byte[] _pD;
 
 	public static byte[] jtr(byte[] data)
@@ -24,7 +16,6 @@ public static class CryptoHelper
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] GetIV()
 	{
 		return null;
@@ -35,13 +26,11 @@ public static class CryptoHelper
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] Obfuscate(byte[] data)
 	{
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	private static byte[] GetPepper()
 	{
 		return null;
@@ -67,7 +56,6 @@ public static class CryptoHelper
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] HexToBytes(string hex)
 	{
 		return null;
@@ -78,7 +66,6 @@ public static class CryptoHelper
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] Decrypt(byte[] data, byte[] key, byte[] iv)
 	{
 		return null;
@@ -119,13 +106,11 @@ public static class CryptoHelper
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] GetDecryptionKey()
 	{
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of some type skipping settings.")]
 	public static byte[] Deobfuscate(byte[] data)
 	{
 		return null;

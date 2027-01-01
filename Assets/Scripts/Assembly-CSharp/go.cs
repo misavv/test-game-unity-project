@@ -11,22 +11,15 @@ using UnityEngine.Rendering;
 public class go : MonoBehaviour
 {
 	[Serializable]
-	[NotObfuscatedCause("Class: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Namespace: Because of compatibility component: .Net Framework - Compatibility : Because of the 'Do not obfuscate serializable classes' settings.")]
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	public struct Blade
 	{
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public Vector3 position;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public Quaternion rotation;
 
-		[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The field is serializable and the settings 'Obfuscate SerializeAble fields' got deactivated.")]
 		public float scale;
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private class gk
 	{
 		public Matrix4x4[] enw;
@@ -48,7 +41,6 @@ public class go : MonoBehaviour
 		public readonly MaterialPropertyBlock eoe;
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private class gl
 	{
 		public MonoBehaviour eof;
@@ -60,7 +52,6 @@ public class go : MonoBehaviour
 		public readonly MaterialPropertyBlock eoi;
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private static class gm
 	{
 		public static readonly Type eoj;
@@ -163,7 +154,6 @@ public class go : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class gn
 	{
 		public Vector3 epa;
@@ -182,98 +172,77 @@ public class go : MonoBehaviour
 	}
 
 	[Tooltip("grass mesh. stand up on Y, pivot at bottom. all submesh same material")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Mesh mesh;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("Transmission/Grass Wind or any with instancing. it draw a copy, instancing turn on by itself")]
 	public Material material;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(1f)]
 	[Tooltip("how far it draw, meter. per batch")]
 	public float drawDistance;
 
 	[Tooltip("batch size (m). smaller = better cull, bigger = less draw calls")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(1f)]
 	public float cellSize;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("last N meter before drawDistance grass get thin and go in ground. 0 = hard edge")]
 	public float fadeDistance;
 
 	[Tooltip("blades small at edge of painted area, this many meter inside. 0 = off. update after you paint")]
 	[Range(0f, 3f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float edgeSoftness;
 
 	[Tooltip("extra bounds for wind (m). not less than wind strength")]
 	[Min(0f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float windPadding;
 
 	[Tooltip("cast shadow. only if shader have shadow caster")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool castShadows;
 
 	[Tooltip("receive shadow")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool receiveShadows;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("Baked Lighting")]
 	[Tooltip("grass take light from baked light probes where it stand (no probes = sky ambient), update by itself after bake. Place Light Probes put them every this many meter, then Generate Lighting")]
 	[Min(0.5f)]
 	public float probeSpacing;
 
 	[Header("Bakery")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("light from Bakery Volumes, every batch get own volume (Volume Receiver not work here, no renderer). turn on in material too")]
 	public bool bakeryVolumes;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("not needed. one volume for all grass")]
 	public MonoBehaviour bakeryVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0.05f)]
 	[Header("Painting")]
 	public float brushRadius;
 
 	[Tooltip("blades per m². not stack up, only until this")]
 	[Range(0.1f, 30f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float density;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("random size")]
 	public Vector2 scaleRange;
 
 	[Tooltip("paint only on this layers. collider is needed")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public LayerMask paintLayers;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 90f)]
 	[Tooltip("max slope, degree")]
 	public float maxSlope;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("tilt with surface. off = straight up")]
 	public bool alignToSurface;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("rotation of every blade. mesh lying down (blender)? put (-90, 0, 0)")]
 	public Vector3 rotationOffset;
 
 	[Tooltip("random tilt, degree")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 45f)]
 	public float randomTilt;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[HideInInspector]
 	public List<Blade> instances;
 
@@ -319,7 +288,6 @@ public class go : MonoBehaviour
 
 	private static readonly int epw;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public const float ProbeHeight = default(float);
 
 	private readonly List<Vector3> epx;
@@ -557,7 +525,6 @@ public class go : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnEnable()
 	{
 	}
@@ -620,7 +587,6 @@ public class go : MonoBehaviour
 		return 0;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDisable()
 	{
 	}
@@ -738,7 +704,6 @@ public class go : MonoBehaviour
 		return 0;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDrawGizmosSelected()
 	{
 	}

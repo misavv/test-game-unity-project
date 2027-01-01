@@ -11,7 +11,6 @@ using UnityEngine;
 [AddComponentMenu("Svyaz/Auto Reconnect")]
 public class x : MonoBehaviour
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class u : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int clm;
@@ -87,7 +86,6 @@ public class x : MonoBehaviour
 			return null;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -151,7 +149,6 @@ public class x : MonoBehaviour
 		}
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class v : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int clr;
@@ -277,7 +274,6 @@ public class x : MonoBehaviour
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -328,7 +324,6 @@ public class x : MonoBehaviour
 	}
 
 	[Tooltip("wait before trying again (seconds)")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float retry;
 
 	private Svyaz.Realtime clz;
@@ -347,7 +342,6 @@ public class x : MonoBehaviour
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -388,12 +382,10 @@ public class x : MonoBehaviour
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	[IteratorStateMachine(typeof(u))]
 	private IEnumerator Back()
 	{

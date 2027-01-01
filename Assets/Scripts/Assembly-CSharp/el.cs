@@ -11,7 +11,6 @@ using UnityEngine.UI;
 [RequireComponent(typeof(bm))]
 public class el : bg<em>
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ej
 	{
 		public string dub;
@@ -33,7 +32,6 @@ public class el : bg<em>
 		}
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ek : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int duc;
@@ -166,7 +164,6 @@ public class el : bg<em>
 			return false;
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -179,175 +176,136 @@ public class el : bg<em>
 		}
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static el Instance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how many second between feast. random x to y")]
 	[Header("feast when")]
 	public Vector2 every;
 
 	[Tooltip("he kill this much = feast over. not enough people = less")]
 	[Min(1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public int killsToEnd;
 
 	[Tooltip("he dont kill this long (second) = game crash and he go to lair of тихо")]
 	[Min(1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float lairAfter;
 
 	[Tooltip("lair scene name. empty = take from тихо (Resources/Tiho). must be in Build Settings")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public string lairScene;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("knife prefab. NO collider on him or eater climb on own knife")]
 	[Header("knife (everybody see)")]
 	public GameObject knifePrefab;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("knife in right hand. off = left")]
 	public bool rightHand;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("move knife in hand until it look good")]
 	public Vector3 knifeLocalPosition;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector3 knifeLocalEuler;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector3 knifeLocalScale;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0f)]
 	[Tooltip("hand this close to body = dead, meter")]
 	public float knifeReach;
 
 	[Tooltip("second wait after kill. so 1 swing = 1 kill not 50")]
 	[Min(0.1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float killCooldown;
 
 	[Header("eater see (only him)")]
 	[Tooltip("food pictures. every player become one. empty = players look normal")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Sprite[] foods;
 
 	[Tooltip("how tall food is, meter")]
 	[Min(0.1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float foodSize;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("screen color")]
 	public Color tint;
 
 	[Range(0f, 1f)]
 	[Tooltip("how much color when max")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxTint;
 
 	[Tooltip("second until color and music is max")]
 	[Min(0.5f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float rampTime;
 
 	[Tooltip("music get louder slow. empty = no music")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip music;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxMusicVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("FEAST text (only him)")]
 	public string feastText;
 
 	[Tooltip("empty = default font")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Font feastFont;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color feastColor;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("FEAST come every x-y second. more fast when he dont kill")]
 	public Vector2 flashEvery;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0.02f)]
 	[Tooltip("how long FEAST stay, second")]
 	public float flashTime;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0.5f)]
 	[Tooltip("meter in front of your eyes. far = easy to read with two eyes (close = double vision)")]
 	public float feastDistance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how tall the letters are at that distance, meter")]
 	[Min(0.05f)]
 	public float feastHeight;
 
 	[Tooltip("play every time FEAST flash. only eater hear, 2d. empty = nothing")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip flashSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float flashVolume;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("chance eater see stinger when he kill")]
 	[Range(0f, 1f)]
 	[Header("kill")]
 	public float stingerChance;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("picture eater see. empty = nothing")]
 	public Sprite stingerImage;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip stingerSound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how long picture stay, second")]
 	[Min(0.05f)]
 	public float stingerTime;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("everybody hear this on dead guy, 3d. empty = nothing")]
 	public AudioClip killSound;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	public float killVolume;
 
 	[Header("fake crash")]
 	[Tooltip("broken sound when crash. empty = nothing")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip crashSound;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float crashVolume;
 
 	[Min(0.1f)]
 	[Tooltip("dead guy crash this long then respawn, second")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float victimCrash;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Min(0.1f)]
 	[Tooltip("eater crash this long then lair, second")]
 	public float lairCrash;
 
 	private RealtimeAvatarManager dug;
 
-	[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is a special name.")]
 	private float next;
 
 	private int duh;
@@ -396,12 +354,10 @@ public class el : bg<em>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -431,7 +387,6 @@ public class el : bg<em>
 	{
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Mute(bool on)
 	{
 	}
@@ -483,7 +438,6 @@ public class el : bg<em>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because the method might be a method called through reflection.")]
 	private void Eat(int me)
 	{
 	}
@@ -617,7 +571,6 @@ public class el : bg<em>
 		return false;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}

@@ -12,7 +12,6 @@ using UnityEngine;
 [AddComponentMenu("Svyaz/Realtime Avatar Voice")]
 public class be : bg<bc>
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class bd : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int cov;
@@ -63,7 +62,6 @@ public class be : bg<bc>
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -187,34 +185,27 @@ public class be : bg<bc>
 	private const int cpc = default(int);
 
 	[Tooltip("wait this much voice before playing (s). less = faster, more = no crackle on bad wifi")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float jitter;
 
 	[Tooltip("mic quieter than this (dB) = not sent")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float gateDb;
 
 	[Tooltip("voice quality. 16000 ok for talk (less internet for relay), 24000 better")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public int bitrate;
 
 	[Range(1f, 6f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how loud other players sound. 1 = normal (mic level), 2 = twice louder. too high = хрипит when they yell")]
 	public float volume;
 
 	[Tooltip("nobody louder than this (dB, after Volume). yelling, earrape, mod mic boost = turned down to this. done on YOUR headset, mods cant skip it. 0 = no limit")]
 	[Range(-40f, 0f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float maxDb;
 
 	private float cpd__BackingField;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static bool Deaf;
 
 	[NonSerialized]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool blocked;
 
 	private bool cpe;
@@ -223,13 +214,10 @@ public class be : bg<bc>
 
 	private bool cpg;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public const string MicPref = null;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static string Picked;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public static be Mine;
 
 	private string cph;
@@ -396,7 +384,6 @@ public class be : bg<bc>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -578,7 +565,6 @@ public class be : bg<bc>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Start()
 	{
 	}
@@ -614,7 +600,6 @@ public class be : bg<bc>
 	{
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void OnDestroy()
 	{
 	}

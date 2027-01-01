@@ -12,7 +12,6 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(RealtimeAvatar))]
 public class fh : bg<fi>
 {
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class ff : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int dya;
@@ -59,7 +58,6 @@ public class fh : bg<fi>
 		{
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -185,7 +183,6 @@ public class fh : bg<fi>
 		}
 	}
 
-	[NotObfuscatedCause("Namespace: Is a nested class and has no namespace.")]
 	private sealed class fg : IEnumerator<object>, IEnumerator, IDisposable
 	{
 		private int dye;
@@ -256,7 +253,6 @@ public class fh : bg<fi>
 			this.buw();
 		}
 
-		[NotObfuscatedCause("Because of compatibility component: .Net Framework - Compatibility : Is Special.")]
 		private bool MoveNext()
 		{
 			return false;
@@ -382,102 +378,79 @@ public class fh : bg<fi>
 	private static readonly CultureInfo m_dyq;
 
 	[Header("gun")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("gun strapped on head. child of Head, OFF in prefab - turn on when he get shocked. empty = placeholder gun")]
 	public GameObject gun;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("press = ray from your head. 1 = also numpad 1")]
 	[Header("ray (only developer)")]
 	public Key key;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("ray length, meter")]
 	public float range;
 
 	[Tooltip("ray this close to player (head or body) = hit, meter. bigger = easier aim with head")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float aimRadius;
 
 	[Header("ban ray (only developer)")]
 	[Tooltip("press = same ray, he is banned 7 days. 2 = also numpad 2")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Key banKey;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("his body after ban: freak out + vomit, then gone. Tools > Gorilla Setup > Ban Death - make prefab")]
 	public ed banDeath;
 
 	[Header("moderator ray (only developer)")]
 	[Tooltip("press = same ray, he is moderator (white tag + name). forever on his headset. 3 = also numpad 3")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Key modKey;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("name under his MODERATOR tag. A-Z a-z 0-9 _ . - up to 16. EMPTY = take moderator away")]
 	public string modName;
 
 	[Tooltip("seconds from strap to bang")]
 	[Min(0.5f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Header("fuse")]
 	public float fuse;
 
 	[Tooltip("ONE tick, played again and again. empty = generated click")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public AudioClip tick;
 
 	[Range(0f, 1f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float tickVolume;
 
 	[Tooltip("ticks per second: at start, at end. faster and faster")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Vector2 tickRate;
 
 	[Tooltip("hear ticking this far, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float tickHear;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("3d, loud. empty = generated bang")]
 	[Header("bang")]
 	public AudioClip bang;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Range(0f, 1f)]
 	public float bangVolume;
 
 	[Tooltip("hear bang this far, meter")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float bangHear;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public Color flashColor;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("light brightness. 8 = max normal, more = burn")]
 	public float flashIntensity;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("light reach, meter")]
 	public float flashRange;
 
 	[Tooltip("light on this long, seconds. split second = 0.05-0.1")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float flashTime;
 
 	[Header("dead")]
 	[Tooltip("glitched t-pose where he died stay this long, seconds")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float deadLife;
 
 	[Tooltip("t-pose shaking, meter. 0 = still")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float deadShake;
 
 	[Tooltip("dead player frozen this long, then he is at spawn of this map, seconds")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public float respawnDelay;
 
 	private static AudioClip dyr;
@@ -709,7 +682,6 @@ public class fh : bg<fi>
 		return 0.0;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Awake()
 	{
 	}
@@ -884,7 +856,6 @@ public class fh : bg<fi>
 		return null;
 	}
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : Is MonoBehaviour Method.")]
 	private void Update()
 	{
 	}
@@ -954,7 +925,7 @@ public class fh : bg<fi>
 		return null;
 	}
 
-	protected virtual void key(fi a, fi b)
+	protected virtual void key__m(fi a, fi b)
 	{
 	}
 

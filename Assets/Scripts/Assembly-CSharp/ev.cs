@@ -4,21 +4,17 @@ using UnityEngine;
 
 public class ev : bg<ew>
 {
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("this renderers get colored. base color multiply with texture")]
 	public Renderer[] renderers;
 
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("color is pick random from here. Mode = Fixed - only this colors, no mixing")]
 	public Gradient colors;
 
 	[Range(0f, 0.5f)]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	[Tooltip("how far from last color (0-1 on gradient)")]
 	public float minChange;
 
 	[Tooltip("owner pick random color first time ever, then same forever (saved, server lock it too). mimic have it off - he copy color of victim")]
-	[NotObfuscatedCause("Because of compatibility component: Unity - Compatibility : The class is a Unity class (MonoBehaviour/...) and the setting 'Obfuscate Public unity fields' is deactivated.")]
 	public bool pickColor;
 
 	private const string dwh = null;
