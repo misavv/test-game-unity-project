@@ -9,6 +9,7 @@ Recovered from `Test game.apk` (Unity 2022.3.41f1, IL2CPP, arm64-v8a).
 - `ProjectSettings/` — project settings recovered from `globalgamemanagers` / assets
 - `_Recovery/AuxiliaryFiles/` — dumped game assemblies from the metadata (`GameAssemblies/`) and `path_id_map.json`
 - `_Recovery/global-metadata.dat` — rebuilt, decrypted IL2CPP metadata (version 31.1) from the encrypted APK metadata
+- `_Recovery/Test game.apk` — original APK, stored via Git LFS (`git lfs pull` after cloning)
 
 ## Recovery notes
 
