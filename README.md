@@ -20,7 +20,7 @@ Recovered from `Test game.apk` (Unity 2022.3.41f1, IL2CPP, arm64-v8a).
 
 ## Large assets not stored in git
 
-GitHub rejects individual files over 100 MB. Five `LightProbes.asset` files from the largest scenes exceed that limit (`courtyard`, `household`, `kids party`, `main scene`, `monument`) and are published as GitHub Release assets instead (if the release upload succeeded). To restore them, place each file back at:
+GitHub rejects individual files over 100 MB. Five `LightProbes.asset` files from the largest scenes exceed that limit (`courtyard`, `household`, `kids party`, `main scene`, `monument`) and are published as GitHub Release assets in the [`large-assets` release](https://github.com/misavv/test-game-unity-project/releases/tag/large-assets). To restore them, download the release assets and place each file back at:
 
 - `Assets/Scenes/courtyard/LightProbes.asset`
 - `Assets/Scenes/household/LightProbes.asset`
